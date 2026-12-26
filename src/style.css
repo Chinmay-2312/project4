@@ -1,0 +1,184 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f3f8;
+    color: #333;
+}
+
+.app {
+    width: 85%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+header {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+header h1 {
+    color: #5268ad;
+}
+
+nav {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 5px;
+    background-color: #6579bd;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #455b9e;
+}
+
+nav button.active {
+    background-color: #344c91;
+}
+
+main {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    min-height: 400px;
+}
+
+h2 {
+    color: #5268ad;
+}
+
+form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input,
+textarea,
+select {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+}
+
+form input[type="text"] {
+    flex: 1;
+    min-width: 180px;
+}
+
+textarea {
+    width: 100%;
+    resize: vertical;
+}
+
+.task-list,
+.notes-list {
+    margin-top: 20px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f5f6fa;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 7px;
+    flex-wrap: wrap;
+}
+
+.task input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+}
+
+.task-info {
+    flex: 1;
+    min-width: 120px;
+}
+
+.task-info span {
+    display: block;
+}
+
+.task-info small {
+    color: #777;
+}
+
+.done {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.filters {
+    margin: 15px 0;
+}
+
+.note {
+    background-color: #f5f6fa;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 7px;
+    overflow-wrap: anywhere;
+}
+
+.note h3 {
+    color: #5268ad;
+}
+
+.note p {
+    white-space: pre-wrap;
+}
+
+.note small {
+    color: #777;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 600px) {
+
+    .app {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    form input,
+    form select,
+    form button {
+        width: 100%;
+    }
+
+    .task {
+        align-items: flex-start;
+    }
+
+}
